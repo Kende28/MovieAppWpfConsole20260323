@@ -1,0 +1,11 @@
+{
+  "profiles": {
+    "MovieApp": {
+      "commandName": "Project"
+    },
+    "MovieAppConsole": {
+      "commandName": "Project",
+      "commandLineArgs": "--stat"
+    }
+  }
+}
